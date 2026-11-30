@@ -1,0 +1,7 @@
+flowchart TD
+    A([Início]) --> B[/Ler temperatura e oxigenio/]
+    B --> C{"temperatura > 30 OU oxigenio < 3?"}
+    C -->|Sim| D[/Exibir: Alerta ambiental/]
+    C -->|Não| E[/Exibir: Condições sem alerta/]
+    D --> F([Fim])
+    E --> F

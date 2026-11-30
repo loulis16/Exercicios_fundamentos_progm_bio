@@ -1,0 +1,7 @@
+flowchart TD
+    A([Início]) --> B[/Ler area e especies/]
+    B --> C{"NÃO ((area >= 100) E (especies >= 10))?"}
+    C -->|Sim| D[/Exibir: Parcela inadequada/]
+    C -->|Não| E[/Exibir: Parcela adequada/]
+    D --> F([Fim])
+    E --> F

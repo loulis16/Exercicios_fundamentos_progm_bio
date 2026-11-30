@@ -1,0 +1,7 @@
+flowchart TD
+    A([Início]) --> B[/Ler temperatura/]
+    B --> C{"temperatura > 25?"}
+    C -->|Sim| D[/Exibir: Temperatura elevada/]
+    C -->|Não| E[/Exibir: Temperatura dentro do limite/]
+    D --> F([Fim])
+    E --> F

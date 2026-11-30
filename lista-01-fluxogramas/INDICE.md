@@ -1,0 +1,17 @@
+# Índice dos fluxogramas
+
+- [1. Temperatura da água](exercicios/01-temperatura-da-agua.md)
+- [2. Contagem de indivíduos](exercicios/02-contagem-de-individuos.md)
+- [3. Verificação de uma faixa de valores](exercicios/03-verificacao-de-uma-faixa-de-valores.md)
+- [4. Identificação de uma espécie por características](exercicios/04-identificacao-de-uma-especie-por-caracteristicas.md)
+- [5. Alerta ambiental](exercicios/05-alerta-ambiental.md)
+- [6. Classificação de um ambiente](exercicios/06-classificacao-de-um-ambiente.md)
+- [7. Triagem de amostras biológicas](exercicios/07-triagem-de-amostras-biologicas.md)
+- [8. Verificação de ausência de dados](exercicios/08-verificacao-de-ausencia-de-dados.md)
+- [9. Identificação de parcelas fora dos critérios](exercicios/09-identificacao-de-parcelas-fora-dos-criterios.md)
+- [10. Classificação de registros](exercicios/10-classificacao-de-registros.md)
+- [11. Números primos](exercicios/11-numeros-primos.md)
+- [12. O tal do π](exercicios/12-o-tal-do.md)
+- [13. Séries numéricas](exercicios/13-series-numericas.md)
+- [14. 3025](exercicios/14-3025.md)
+- [15. Mais séries](exercicios/15-mais-series.md)

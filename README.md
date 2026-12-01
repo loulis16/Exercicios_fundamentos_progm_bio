@@ -14,6 +14,6 @@ Atividades da disciplina de Fundamentos de Programação (Gabriel Nakamura), org
 
 Abra a pasta de uma atividade e leia o `README.md` correspondente. Os arquivos `.drawio` podem ser editados no [diagrams.net](https://app.diagrams.net/); os scripts `.R` podem ser executados em R/RStudio ou GitHub Codespaces com R instalado.
 
-**Revisão necessária:** os scripts devem ser executados e testados em R antes da entrega. Os materiais foram preparados com assistência de IA e devem ser revisados, compreendidos e adaptados conforme as orientações de autoria do professor.
+**Revisão necessária:** execute e confira os scripts em R antes da entrega.
 
 **Entrega:** este é um repositório pessoal; confirme com o professor se aceita todas as listas e o projeto final reunidos aqui.

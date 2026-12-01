@@ -9,11 +9,3 @@ Atividades da disciplina de Fundamentos de Programação (Gabriel Nakamura), org
 | [Lista 3 — Comparações, índices e trocas](lista-03-comparacoes-indices-trocas/README.md) | 5 exercícios em R |
 | [Lista 4 — Generalizações e funções](lista-04-generalizacoes-funcoes/README.md) | 5 exercícios em R |
 | [Projeto final — Amostras de DNA](projeto-final-dna/README.md) | Pergunta, fluxograma, algoritmo R e dados de exemplo |
-
-## Uso
-
-Abra a pasta de uma atividade e leia o `README.md` correspondente. Os arquivos `.drawio` podem ser editados no [diagrams.net](https://app.diagrams.net/); os scripts `.R` podem ser executados em R/RStudio ou GitHub Codespaces com R instalado.
-
-**Revisão necessária:** execute e confira os scripts em R antes da entrega.
-
-**Entrega:** este é um repositório pessoal; confirme com o professor se aceita todas as listas e o projeto final reunidos aqui.

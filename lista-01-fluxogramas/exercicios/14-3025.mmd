@@ -1,9 +1,0 @@
-flowchart TD
-    A([Início]) --> B[/Ler numero inteiro de 4 algarismos/]
-    B --> C["primeiros ← numero // 100"]
-    C --> D["ultimos ← numero % 100"]
-    D --> E{"(primeiros + ultimos)^2 == numero?"}
-    E -->|Sim| F[/Exibir: Possui a propriedade/]
-    E -->|Não| G[/Exibir: Não possui a propriedade/]
-    F --> H([Fim])
-    G --> H

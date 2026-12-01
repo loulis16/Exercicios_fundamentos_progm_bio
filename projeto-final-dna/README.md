@@ -1,5 +1,3 @@
-> **Pasta independente:** Projeto final — classificação e priorização de amostras de DNA, dentro do repositório da disciplina.
-
 # Projeto final - Classificacao e priorizacao de amostras de DNA
 
 ## 1. Pergunta
@@ -41,8 +39,6 @@ A ordenacao e feita comparando elementos e trocando linhas completas do conjunto
 
 [Visualizar o fluxograma no GitHub](fluxogramas/fluxograma_principal.md)
 
-O arquivo `fluxogramas/fluxograma_principal.mmd` tambem pode ser aberto no Mermaid Live Editor. Para editar com formas graficas, abra `fluxogramas/fluxograma_principal.drawio` no draw.io.
-
 ## 6. Estrutura do projeto
 
 ```text
@@ -58,31 +54,7 @@ projeto_final_classificacao_DNA/
     └── fluxograma_principal.mmd
 ```
 
-## 7. Execucao
-
-No terminal, dentro da pasta principal, com R instalado:
-
-```bash
-Rscript projeto_final.R
-```
-
-Para usar dados proprios:
-
-```bash
-Rscript projeto_final.R dados/meus_dados.csv
-```
-
-O programa imprime uma tabela e gera `resultado_classificacao.csv`.
-
-Para verificar cenarios de teste:
-
-```bash
-Rscript testes.R
-```
-
-Se usar RStudio, abra a pasta do projeto como diretorio de trabalho e execute o script `projeto_final.R`.
-
-## 8. Resultado esperado para os dados de exemplo
+## 7. Resultado esperado para os dados de exemplo
 
 **6 de 10** amostras atendem aos limites didaticos. As elegiveis, em ordem de concentracao decrescente, sao:
 
@@ -90,18 +62,14 @@ Se usar RStudio, abra a pasta do projeto como diretorio de trabalho e execute o 
 
 As amostras `A03`, `A06`, `A02` e `A08` ficam para reavaliacao.
 
-Esse resultado e deduzido dos dados de exemplo; a execucao de R deve ser feita e conferida no computador ou Codespace antes da entrega.
-
-## 9. Limitacoes
+## 8. Limitacoes
 
 - Os dados fornecidos sao ficticios.
 - Os criterios sao simplificacoes para pratica de programacao, nao um protocolo laboratorial validado.
 - A utilizacao de DNA em PCR, sequenciamento ou outros ensaios depende de requisitos especificos.
 - A ordenacao por concentracao e uma **priorizacao operacional**, nao uma pontuacao universal de qualidade.
 
-## 10. Referencias tecnicas
+## 9. Referencias tecnicas
 
 - Thermo Fisher Scientific, NanoDrop: https://www.thermofisher.com/us/en/home/industrial/spectroscopy-elemental-isotope-analysis/molecular-spectroscopy/uv-vis-spectrophotometry/instruments/nanodrop/resources.html
 - Sigma-Aldrich, Nucleic Acid Sample Preparation Methodology: https://www.sigmaaldrich.com/BR/en/technical-documents/protocol/genomics/dna-and-rna-purification/nucleic-acid-sample-preparation-methodology
-
-**Antes da entrega:** execute os testes e confira os resultados do projeto.

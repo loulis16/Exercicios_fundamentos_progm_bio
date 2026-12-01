@@ -28,4 +28,4 @@ source("01_transformando_em_funcao.R")
 
 Para enviar alterações ao GitHub: **Source Control → Stage (+) → Commit → Sync Changes/Push**.
 
-**Atenção:** o professor restringe o uso de IA nas listas. Estude e reescreva as soluções com compreensão própria antes de entregar. Os scripts contêm testes, mas não foi possível executá-los em R durante a preparação.
+**Verificação:** os scripts contêm testes que devem ser executados e conferidos em R antes da entrega.

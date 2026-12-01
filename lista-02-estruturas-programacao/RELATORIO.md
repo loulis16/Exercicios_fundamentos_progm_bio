@@ -1,13 +1,5 @@
 # Relatório — Lista 2: estruturas de programação
 
-## Observação sobre o enunciado
-
-O texto introdutório menciona **três** atividades sequenciais, **três** de repetição e **três** de decisão, mas o formulário de entrega mostra apenas **seis** espaços (três sequenciais e três de repetição). Para atender à exigência mais abrangente, este material inclui **nove exercícios**, com uma Parte III adicional para estruturas de decisão. Confirme o formato de entrega com o professor.
-
-As atividades sequenciais 1–3 são adaptações dos temas da Lista 1, de acordo com a autorização expressa no enunciado.
-
-Os resultados abaixo são **esperados** a partir da lógica e dos dados; os scripts devem ser executados em R para conferência.
-
 ## Parte I — Estruturas sequenciais
 
 ### 1. Decomposição de um número

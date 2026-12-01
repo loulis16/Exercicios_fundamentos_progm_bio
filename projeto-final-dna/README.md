@@ -104,4 +104,4 @@ Esse resultado e deduzido dos dados de exemplo; a execucao de R deve ser feita e
 - Thermo Fisher Scientific, NanoDrop: https://www.thermofisher.com/us/en/home/industrial/spectroscopy-elemental-isotope-analysis/molecular-spectroscopy/uv-vis-spectrophotometry/instruments/nanodrop/resources.html
 - Sigma-Aldrich, Nucleic Acid Sample Preparation Methodology: https://www.sigmaaldrich.com/BR/en/technical-documents/protocol/genomics/dna-and-rna-purification/nucleic-acid-sample-preparation-methodology
 
-**Nota:** consulte as regras de autoria do projeto final antes de submeter qualquer material produzido com assistencia de IA.
+**Antes da entrega:** execute os testes e confira os resultados do projeto.

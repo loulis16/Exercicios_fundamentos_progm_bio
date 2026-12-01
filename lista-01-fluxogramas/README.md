@@ -6,15 +6,6 @@
 
 O enunciado pede fluxogramas usando os símbolos convencionais. Os diagramas abaixo seguem essas regras: **elipse** (`([ ])`) para início/fim, **paralelogramo** (`[/ /]`) para leitura/exibição, **retângulo** (`[ ]`) para processamento, **losango** (`{ }`) para decisão e **setas** para o fluxo. As setas dos losangos possuem rótulos **Sim/Não**.
 
-## Como usar
-
-1. Crie um repositório no GitHub e envie este `README.md`. O GitHub mostra os fluxogramas automaticamente.
-2. Para editar um exercício, abra seu arquivo individual em `exercicios/` e altere o trecho entre ` ```mermaid ` e ` ``` `.
-3. Você também pode copiar o bloco Mermaid para o [Mermaid Live Editor](https://mermaid.live/) para visualizar, editar ou exportar como imagem.
-4. Nesta lista, o professor solicita fluxogramas — os arquivos principais são `.drawio`, acompanhados das versões `.md` e `.mmd`.
-
-> **Observações sobre a lista:** nos exercícios 12 e 13, o critério da diferença é `0.000000000005` (5 × 10⁻¹²). A série de Leibniz é extremamente lenta: seriam cerca de **400 bilhões de parcelas** para alcançar esse critério por diferenças sucessivas, portanto o fluxograma está matematicamente correto, mas a execução literal é impraticável. No exercício 13 o enunciado chama o resultado de `n`, embora use a mesma série para π. No exercício 15, a divisão não existe se `X` for -3, -5, …, -101; o fluxograma protege esse caso.
-
 ## Fluxogramas
 ### 1. Temperatura da água
 
